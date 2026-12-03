@@ -76,6 +76,8 @@ Directly reusable within existing application audit work, with no separate AI en
 
 **Practical recommendation:** rather than running AI audits as standalone engagements forever, **fold D5, D6 and D9 into the standard application audit programme within two cycles.** Any application audit touching a system with an embedded model should test these as a matter of course. That is how this becomes sustainable rather than a permanent specialist overhead.
 
+*Update, December 2026:* this recommendation is now built out in [13 — Application Systems Audit Lens](13-Application-Systems-Audit-Lens.md) and [04 Step 5](04-Audit-Methodology.md). See the addendum at the end of this file for an application audit head's challenge to it.
+
 ---
 
 ## 6. Which parts are most relevant to infrastructure audit?
@@ -189,6 +191,25 @@ Its two real weaknesses are that it could deliver an inventory instead of assura
 - A funding proposal for quarterly continuous monitoring submitted with the report
 
 **And the instruction I would give the engagement lead:** do the inventory, do the five core tests, write eight good findings instead of twenty weak ones, and be explicit about what we did not look at. In a new discipline, a narrower report that holds up under challenge builds far more credibility than a broad one that does not.
+
+
+---
+
+## Addendum (December 2026) — challenge from a Head of Application Systems Audit
+
+> **Reviewer's position:** Head of Application Systems Audit, reviewing the pack after the role was retitled *AI Governance and AI Risk Audit* and placed in my section. I care about one thing: does this make my application audits better, or does it bolt on a parallel workload?
+
+**What works.** File 13 speaks my language. Mapping AI onto input, processing, output, interface, standing data and audit trail means my team can extend existing programmes instead of learning a new one. Treating thresholds and prompts as standing data is the single most useful idea — it turns an "AI" problem into a change control test we already know how to run. And the RMiT S 17.1 / Appendix 9 go-live gate gives us **mandatory** criteria for pre-implementation reviews, which ends the "there's no AI regulation" argument at go-live.
+
+**What I would challenge.**
+
+1. **Processing assurance is still the weak point.** Version integrity plus monitoring is reasonable, but on a high-risk model it is indirect. For credit and fraud models, I want outcome sampling on both sides of the threshold in *every* engagement, not as an option, and a specialist view on validation quality at least once per cycle.
+2. **IPE will catch people out.** Monitoring and drift reports come from the same team that owns the model. If we rely on them to conclude on operating effectiveness, we must test their completeness and logic first. Make that an explicit step in 13 §13.2, not an assumption.
+3. **"Critical system" is a judgement the first line makes.** The S 17.1 gate only bites if the system is classified critical. Test the classification itself — I have seen customer-facing channels classified non-critical to avoid exactly this kind of requirement.
+4. **Vendor AI features (A7) are the real volume.** Most AI in our estate will arrive inside SaaS releases, not as built models. A7 should be a standing check in every SaaS application audit, not a one-off test.
+5. **Don't let the AI screening questions become a tick-box.** Four questions on a planning memo is cheap; it only works if someone checks the answers against the AI inventory and vendor release notes.
+
+**Conclusion.** Proceed. Add explicit IPE testing to the automated-control approach, add a test of critical-system classification to A6, and make A7 standing. With those, this belongs inside the application audit methodology rather than alongside it.
 
 ---
 

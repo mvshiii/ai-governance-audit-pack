@@ -1,6 +1,6 @@
 # 01 — AI Governance Fundamentals
 
-> Written for someone who already understands IT General Controls, cybersecurity audit and technology risk, but has limited AI exposure.
+> Written for someone who already understands IT General Controls, cybersecurity audit and technology risk, but has limited AI exposure. If your role sits in an **application systems audit** section, read §2.2 at the end of this file, then [13](13-Application-Systems-Audit-Lens.md).
 
 ---
 
@@ -352,6 +352,27 @@ From an audit-planning perspective, if your resources are limited, weight your e
 | 4 | **Data Preparation** | Root cause of bias, quality and privacy failures; lineage usually incomplete |
 | 5 | **Validation & Approval** | Independence and sequencing failures are easy to prove with dates and names |
 | 6 | **Inventory / Intake** | Shadow AI; you cannot govern what you have not listed |
+
+---
+
+## 2.2 The lifecycle through an application audit lens
+
+🔴 **MUST-KNOW for application systems auditors.** The AI lifecycle is an application lifecycle with extra gates. Each stage lines up with work an application audit section already does:
+
+| AI lifecycle stage | Application audit activity it maps to | What to add for AI | RMiT hook (25 Sep 2026 issue) |
+|---|---|---|---|
+| 1–2 Idea, risk assessment | Project intake; new-system risk assessment | Is it AI? Is it a critical system? Does it make automated customer decisions? | S 9.2(c) — emerging-technology risk identification |
+| 3 Design | Design review; business requirements | Explainability, human review, fallback and decision logging as *design* requirements | Appendix 9 para 1(b) — acceptance criteria |
+| 4 Data preparation | Data migration and interface review | Lineage, lawful basis, input validation rules, data quality thresholds | — (PDPA / JPDP DPbD) |
+| 5 Develop / procure | SDLC review; vendor selection review | Model registry; vendor no-training clause; model change notification | Third-party provisions |
+| 6 Test & validate | UAT review; **pre-implementation review** | Independent validation as a separate gate from UAT; adversarial and fairness testing | Appendix 9 para 2(a)–(b); **S 17.1(c) third-party pre-implementation review** |
+| 7 Approve | Go-live sign-off | Readiness confirmation; BNM consultation for first-time critical-system use | **S 17.1** and Appendix 7 Part B |
+| 8 Deploy | Post-implementation review | Deployed version = approved version; parameters as approved | Change management |
+| 9 Monitor | Application controls testing; automated-control reliance | Outcome and drift monitoring; sampling either side of the threshold | Appendix 9 para 2(d) |
+| 10 Change / retrain | Change management; standing-data changes | Thresholds, prompts, model versions treated as standing data | Change management |
+| 11 Retire | Decommissioning review | Decision records and model versions retained for disputes | Logging / retention |
+
+> 💡 **Interview line:** *"I'd embed AI into the application audits we already run — pre-implementation, post-implementation and application controls reviews — rather than treat it as a separate audit."* Full detail and test cards in [13](13-Application-Systems-Audit-Lens.md).
 
 ---
 

@@ -1,6 +1,6 @@
 # 09 — Knowledge Review Questions
 
-30 questions with model answers. Use for self-testing, team training, or interview preparation.
+36 questions with model answers. Use for self-testing, team training, or interview preparation. **Section E (Q31–36) is for the *AI Governance and AI Risk Audit* role in an application systems audit section** — start there if that is your interview.
 
 **How to use:** cover the answer, give yourself two minutes, then compare. The model answers are written at the level you should be able to speak at — not read from.
 
@@ -88,7 +88,7 @@ Five things change for an auditor. It is **non-deterministic**, so you cannot te
 **Model answer**
 In five steps.
 
-First, settle the criteria before fieldwork — separate mandatory requirements (RMiT, PDPA and the JPDP guidelines, FSA s.134, outsourcing, e-KYC) from expected industry practice (the ABM-endorsed AI Governance Framework) from direction of travel (the BNM discussion paper). Label every finding by tier in the report.
+First, settle the criteria before fieldwork — separate mandatory requirements (RMiT, PDPA and the JPDP guidelines, FSA s.134, outsourcing, e-KYC) from expected industry practice (the ABM-endorsed AI Governance Framework) from direction of travel (the BNM discussion paper and its November 2026 feedback statement, and the national AI Governance Bill). Label every finding by tier in the report.
 
 Second, write down a scope definition of what counts as AI, and test it against borderline cases — a rules engine, a purchased CRM with a lead scorer, an RPA bot, a GenAI copilot. The phrase that catches what everyone misses is "embedded within a purchased product."
 
@@ -421,6 +421,82 @@ What is genuinely new is five control objectives — fairness, explainability, d
 Where we need help is assessing the *technical adequacy* of validation and fairness methodology — whether the chosen metric suits the problem, whether the hold-out sample was representative, whether the monitoring approach would actually detect drift. That is perhaps five days of specialist input on high-risk models.
 
 So my answer is: we can deliver a credible, high-value AI governance audit this cycle with the team we have, provided we state clearly in the report what we did and did not opine on. What I would not do is let the report imply we validated models when we assured the governance of validation. **The scope limitation paragraph is not a weakness in the audit — it is what makes the rest of it defensible.**
+
+---
+
+# SECTION E — Application Systems Audit and the Role (Q31–36)
+
+### Q31. What is the difference between AI governance audit and AI risk audit, and how do they fit in an application audit section?
+
+**Model answer**
+AI governance audit asks whether the institution has the machinery to control AI at all: policy, accountable owners, an inventory, risk tiering, an oversight forum and an effective second line. It is entity-level.
+
+AI risk audit takes one AI system and asks whether its specific risks — data, model, security, fairness, resilience, third party — are identified and controlled. It is system-level, and that is where application audit lives.
+
+In practice I would run a governance baseline every one to two years, and get system-level assurance through the application audits already in the plan: pre-implementation reviews, post-implementation reviews and application controls reviews, each with an AI screening step. The governance audit tells you whether the framework exists; the application audits tell you whether it works on real systems.
+
+---
+
+### Q32. How do you get assurance over processing when you cannot recalculate a model's output?
+
+**Model answer**
+The classic application test — re-perform the calculation — doesn't work, because the logic is learned rather than written. So I move the assurance to the controls around the processing step.
+
+First, **version integrity**: the model running in production is the one that was independently validated and approved — I take the version identifier from production myself and match it to the registry and the approval.
+
+Second, **parameters as standing data**: thresholds, cut-offs and rule overlays are changed only through change control.
+
+Third, **release testing**: the institution runs a fixed benchmark test set on each release and compares results.
+
+Fourth, **outcome monitoring over the period**: performance and drift reports, thresholds set in advance, and a documented response to each breach.
+
+Then I sample outcomes on **both sides of the threshold** — including cases just below it, which is where a degrading model hides. That combination gives processing assurance without re-performance.
+
+---
+
+### Q33. Does BNM regulate AI? What would you audit against?
+
+**Model answer**
+There is no AI-specific BNM policy document, and the Feedback Statement of 19 November 2026 confirmed a principles-based, proportionate approach with none planned. But that doesn't mean no criteria.
+
+**RMiT** applies to every AI system as a technology system, and it addresses AI directly as *emerging technology*: S 9.2(c) requires the technology risk framework to identify emerging-technology risks; **S 17.1** requires BNM consultation, an Appendix 9 risk assessment, a readiness confirmation and a third-party pre-implementation review before first-time use in a critical system; and **Appendix 9** sets out what must be true before production — testing, readiness to suspend, ongoing monitoring and disclosure to users. That is a mandatory go-live checklist an application auditor can test today.
+
+Alongside RMiT: the PDPA and the JPDP guidelines on automated decision-making and DPIA from April 2026, FSA s.134 secrecy, outsourcing, fair treatment and e-KYC. Expected practice is the AICB AI Governance Framework, with an AI Model Risk Management Framework coming. And the national AI Governance Bill is due in Parliament by Q1 2027 — I would treat that as forward-looking only, and label every finding by tier.
+
+---
+
+### Q34. An AI fraud model is a key automated control. How do you test it?
+
+**Model answer**
+Four steps. **Design**: obtain the documented logic — inputs, threshold, rule overlays, expected alert rate — and confirm independent validation. **Implementation**: confirm the version and threshold in production match what was approved. **Operating effectiveness over the period**: ITGCs on access and change for the model *and* its parameters, plus evidence the model was monitored throughout and every breach was acted on. **Outcome sampling**: sample alerts and non-alerts, including near-threshold non-alerts, and compare against confirmed fraud that the model missed.
+
+The criteria are mandatory: RMiT S 12.4 requires fraud detection to be updated promptly for new modus operandi, and Appendix 11 now names account takeover using advanced AI tools as a scenario to detect.
+
+---
+
+### Q35. You are asked to do a pre-implementation review of a GenAI assistant going into the mobile banking app. What do you look at?
+
+**Model answer**
+First, the regulatory gate. Mobile banking is almost certainly a critical system, so if this is the bank's first emerging-technology use there, **RMiT S 17.1** applies: BNM consultation before go-live, an Appendix 9 risk assessment in the Appendix 7 format, a signed readiness confirmation, and a third-party pre-implementation review. If any are missing, go-live should not proceed.
+
+Second, the Appendix 9 checklist: testing beyond UAT — performance, resilience and adversarial testing including prompt injection; which industry standard was used, and if none, what limits were placed on the rollout; a tested kill switch and fallback; a monitoring plan for output quality, not just uptime; and disclosure to customers that they are talking to AI.
+
+Third, application controls: what customer data the assistant can retrieve, and whether it enforces the customer's own entitlements; output validation; prompt and response logging, classified as sensitive; prompts and guardrails under change control.
+
+Fourth, third party: the vendor model, data residency, no-training clause, model change notification, and FSA s.134 if customer information flows to the vendor.
+
+---
+
+### Q36. What would you do in your first 90 days in this role?
+
+**Model answer**
+**First 30 days** — learn the application audit universe and tag which applications contain AI, including vendor features switched on by release. Read the 25 September 2026 RMiT and the JPDP ADMP guideline, and agree the criteria tiers with the section head.
+
+**By 60 days** — add the AI control objectives to the existing application audit programme: input, processing, output, interface, standing data, access and audit trail. Pilot them on one high-risk application, with the RMiT S 17.1 go-live gate test across every AI component in a critical system.
+
+**By 90 days** — propose an AI audit plan for the year based on the inventory and risk rating, agree specialist support for model validation quality, and brief the section on the go-live gate and the AI screening questions for every application audit.
+
+The point I would make: **the quickest value is the go-live gate test** — it uses mandatory criteria, takes days rather than weeks, and immediately shows where AI sits in critical systems.
 
 ---
 

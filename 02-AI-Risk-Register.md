@@ -317,6 +317,52 @@ Covered at 3.1. The distinct conduct dimension: this is not only a model risk is
 
 ---
 
+## 9. APPLICATION CONTROL RISKS
+
+*Added December 2026 for the application systems audit lens — see [13](13-Application-Systems-Audit-Lens.md) for the matching test cards A1–A7.*
+
+### 9.1 Decision parameters changed outside control
+| | |
+|---|---|
+| **Risk** | Thresholds, cut-offs, rule overlays or prompt templates — the AI's *standing data* — are changed without authorisation, testing or audit trail |
+| **Banking example** | Fraud Operations lowers the card-not-present fraud score threshold to reduce customer complaints about declined transactions. No ticket, no impact analysis. Confirmed fraud losses rise over the next quarter |
+| **Possible control** | Parameters held in a controlled configuration store; ticket with business and risk approval; impact analysis before change; restricted edit access; periodic review of the change log |
+| **Possible audit test** | Compare parameter values at period start and end; trace every difference to an approved ticket. Identify who can edit parameters. (Test A2) |
+
+### 9.2 Production model differs from the approved model
+| | |
+|---|---|
+| **Risk** | The model making live decisions is not the version that was validated and approved |
+| **Banking example** | A data scientist redeploys a retrained credit model to fix a performance dip. The validation report and approval minutes describe the previous version |
+| **Possible control** | Model registry with version identifiers or hashes; deployment pipeline that promotes only approved versions; second approver for production deployments |
+| **Possible audit test** | Take the version identifier from production directly and match it to the registry, validation report and approval. Trace every deployment in the period to a change ticket. (Test A1) |
+
+### 9.3 Input and interface integrity failure
+| | |
+|---|---|
+| **Risk** | Inputs are missing, defaulted or out of range, or records drop between source, model and decision systems — the model scores confidently on bad data |
+| **Banking example** | A source-system change defaults declared income to zero for 9% of applications. The scoring model continues to score them and no alert fires |
+| **Possible control** | Schema and range validation; null/default-rate alerting; record-count reconciliations between source, scoring and decision systems; exception queue with owner |
+| **Possible audit test** | Re-perform one day's reconciliation: records sent to scoring vs scores returned vs decisions recorded. Compare production null rates to the build dataset. (Test A3) |
+
+### 9.4 AI switched on inside vendor applications
+| | |
+|---|---|
+| **Risk** | A vendor release adds AI features to an application already in production; they are enabled by default or by a business administrator, bypassing every AI control |
+| **Banking example** | The CRM vendor adds AI email drafting and call summarisation in a quarterly release. A business administrator enables both. Customer call notes now go to the vendor's model provider |
+| **Possible control** | Release notes reviewed for AI features; AI features off by default until assessed; tenant admin rights restricted; contract restricts vendor training on bank data |
+| **Possible audit test** | For the top 10 SaaS applications, list AI features released in the period and inspect tenant settings. Trace each enabled feature to an assessment and the inventory. (Test A7) |
+
+### 9.5 AI goes live in a critical system without the RMiT emerging-technology gate
+| | |
+|---|---|
+| **Risk** | First-time use of AI in a critical system without BNM consultation, an Appendix 9 risk assessment, a readiness confirmation and a third-party pre-implementation review — a direct RMiT S 17.1 breach |
+| **Banking example** | A GenAI assistant is added to the mobile banking app's servicing journey as an "enhancement". The project is never flagged as emerging technology, so no S 17.1 steps take place |
+| **Possible control** | SDLC gate that flags emerging technology and critical systems; Appendix 9 risk assessment template; S 17.1 checklist; AI roadmap in the annual outsourcing plan (S 17.5) |
+| **Possible audit test** | List AI components that went live in the period; for those in critical systems, obtain the Appendix 9 assessment, Part B confirmation, pre-implementation review and BNM correspondence. (Test A6) |
+
+---
+
 ## Quick mapping: risk family → primary audit domain
 
 | Risk family | Maps to audit domain (see [05](05-Audit-Domains-and-IT-Audit-Linkage.md)) |
@@ -329,6 +375,7 @@ Covered at 3.1. The distinct conduct dimension: this is not only a model risk is
 | Third-party | D8 Third-Party & Cloud AI |
 | Operational | D9 Monitoring, Change & Incident Management; D3 Risk Assessment |
 | Customer / ethical | D6 Fairness, Explainability & Human Oversight |
+| Application control | D9 Change; D5 Development & Validation; D11 Resilience — tested through the application audit programme ([13](13-Application-Systems-Audit-Lens.md)) |
 
 ---
 

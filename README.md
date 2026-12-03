@@ -13,18 +13,18 @@
 | # | File | Covers | Read it when |
 |---|------|--------|--------------|
 | 01 | [AI Governance Fundamentals](01-AI-Governance-Fundamentals.md) | What AI actually is (auditor-level), what AI Governance is, the AI lifecycle | First. Everything else assumes it. |
-| 02 | [AI Risk Register](02-AI-Risk-Register.md) | 8 risk families → banking example → control → audit test | Building a risk-and-control matrix |
+| 02 | [AI Risk Register](02-AI-Risk-Register.md) | 9 risk families (incl. application control risks) → banking example → control → audit test | Building a risk-and-control matrix |
 | 03 | [Malaysian Landscape](03-Malaysian-Landscape.md) | What is regulation vs guidance vs voluntary standard, and the baseline to audit against | Setting audit criteria |
-| 04 | [Audit Methodology](04-Audit-Methodology.md) | 6-phase methodology + practical walkthrough, inventory, risk rating, sampling | Planning an engagement |
-| 05 | [Audit Domains & IT Audit Linkage](05-Audit-Domains-and-IT-Audit-Linkage.md) | 10 consolidated audit domains; how they extend existing IT audit | Building the audit programme |
+| 04 | [Audit Methodology](04-Audit-Methodology.md) | 6-phase methodology + practical walkthrough, inventory, risk rating, sampling, embedding AI in the application audit plan (Step 5) | Planning an engagement |
+| 05 | [Audit Domains & IT Audit Linkage](05-Audit-Domains-and-IT-Audit-Linkage.md) | 11 consolidated audit domains; how they extend existing IT general controls (§8.2) and application controls (§8.4) | Building the audit programme |
 | 06 | [Sample Audit Tests](06-Sample-Audit-Tests.md) | 14 detailed test cards (objective→risk→control→evidence→procedure→finding) | Fieldwork |
 | 07 | [Specialist Reliance](07-Specialist-Reliance.md) | Where you stop and a specialist starts | Scoping and resourcing |
-| 08 | [Presentation Deck](08-Presentation-Deck.md) | 12 slides, ready-to-copy content + speaker notes | Presenting to CIA / senior management |
+| 08 | [Presentation Deck](08-Presentation-Deck.md) | 13 slides, ready-to-copy content + speaker notes (Slide 11: application audit lens + RMiT go-live gate) | Presenting to CIA / application audit head / senior management |
 | — | **[Rendered deck (web page)](https://claude.ai/code/artifact/a4d3f107-34f2-49cf-9552-ec999d2c0714)** | The same deck, laid out, with a Presenter / Slides-only toggle | Rehearsing or sharing the deck |
-| 09 | [Knowledge Review](09-Knowledge-Review.md) | 30 questions with model answers | Self-testing, interviews, team training |
-| 10 | [Transferable Skills](10-Transferable-Skills.md) | How cybersecurity audit experience maps across | Personal development planning |
+| 09 | [Knowledge Review](09-Knowledge-Review.md) | 36 questions with model answers (Q31–36: application audit role) | Self-testing, interviews, team training |
+| 10 | [Transferable Skills](10-Transferable-Skills.md) | How cybersecurity audit experience maps across, plus application audit skills for this role (§10.7) | Personal development planning |
 | 11 | [Cheat Sheet](11-Cheat-Sheet.md) | One-page revision sheet | Before a meeting or exam |
-| 12 | [Critical Review](12-Critical-Review.md) | Head of IT Audit challenging this methodology | Before you commit to the approach |
+| 12 | [Critical Review](12-Critical-Review.md) | Head of IT Audit challenging this methodology, plus a Head of Application Systems Audit addendum | Before you commit to the approach |
 | 13 | [Application Systems Audit Lens](13-Application-Systems-Audit-Lens.md) | AI as an application: input / processing / output / interface / standing-data controls, RMiT S 17.1 + Appendix 9 go-live gate, 7 application-level test cards, interview prep for the role | Interviewing for, or working in, application systems audit |
 
 ---
@@ -62,3 +62,4 @@ Regulatory positions in this pack were verified against primary sources in Septe
 | AICB **AI Model Risk Management Framework** | Forthcoming | Named by BNM; future Tier 2 benchmark for validation and monitoring |
 | SC Malaysia **MCCG review** consultation | Jul 2026 | Board oversight and disclosure of AI use for PLCs |
 | New file **13** | Dec 2026 | Application systems audit lens for the *AI Governance and AI Risk Audit* role |
+| Role framing across 01–12 | Dec 2026 | 01 §2.2 lifecycle as application lifecycle · 02 §9 application control risks · 04 Step 5 embedding AI in the application audit plan · 05 §8.4 application controls table · 06 links to A1–A7 · 08 new Slide 11 · 09 Section E · 10 §10.7 · 11 application lens box · 12 application audit head addendum |

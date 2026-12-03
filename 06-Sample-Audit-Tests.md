@@ -419,7 +419,9 @@ Approved/blocked service list and proxy configuration · tenant configuration ev
 
 **Evidence discipline:** for Tests 5, 10, 11 and 13, insist on **system-extracted evidence**. A spreadsheet prepared by the team you are auditing is not an access list; it is an assertion about an access list.
 
-**Authorisation:** Tests 12 and 14 include active testing. Obtain written authorisation from the Head of IT Audit and notify the CISO before performing any test that touches production systems or attempts to access restricted content.
+**Application-level companions:** [13 §13.4](13-Application-Systems-Audit-Lens.md) adds seven application-level cards — **A1** production model version integrity, **A2** thresholds and prompts as standing data, **A3** input validation and interface reconciliation, **A4** fallback and kill switch, **A5** GenAI application output controls, **A6** RMiT S 17.1 / Appendix 9 go-live gate, **A7** AI switched on inside vendor applications. Pair A1 and A2 with Test 10 (change), A3 with Test 4 (data), A5 with Test 14 (GenAI) and A7 with Test 13 (third party). In an application audit section, **A6 is the best first test**: mandatory criteria, quick to run, and it shows where AI sits in critical systems.
+
+**Authorisation:** Tests 12, 14 and A5 include active testing. Obtain written authorisation from the Head of IT Audit and notify the CISO before performing any test that touches production systems or attempts to access restricted content.
 
 ---
 

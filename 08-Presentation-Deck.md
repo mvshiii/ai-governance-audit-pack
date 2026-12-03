@@ -1,6 +1,7 @@
 # 08 — Presentation: Risk-Based Approach to AI Governance Audit
 
-**Audience:** Chief Internal Auditor · Head of IT Audit · Technology Risk leadership · Senior management
+**Audience:** Chief Internal Auditor · Head of IT Audit · **Head of Application Systems Audit** · Technology Risk leadership · Senior management
+**Role context:** *AI Governance and AI Risk Audit*, application systems audit section. Slide 11 is the application audit slide — if the interview panel is the application audit head, lead with Slides 4, 10 and 11.
 **Duration:** 25 minutes presentation + 15 minutes discussion
 **Tone:** Executive. Decision-oriented. Not academic.
 
@@ -19,7 +20,7 @@ Internal Audit has a defined, credible method for providing assurance over AI.
 > # Risk-Based Approach to AI Governance Audit
 > ### Providing assurance over artificial intelligence using the discipline we already have
 >
-> Internal Audit — Technology & Cybersecurity
+> Internal Audit — Application Systems Audit
 > [Month Year]
 
 **Recommended Visual Layout**
@@ -369,7 +370,45 @@ Two stacked blocks joined by a large "+", resolving into a single result bar at 
 
 ---
 
-## SLIDE 11 — Reporting and Continuous Monitoring
+## SLIDE 11 — The Application Audit Lens and the Go-Live Gate
+
+**Key Message**
+Most AI assurance can come through the application audits we already run — and RMiT gives us a mandatory AI go-live checklist.
+
+**Ready-to-copy Slide Content**
+> ## AI is an application with a learned processing step
+>
+> | We already test | For AI, we add |
+> |---|---|
+> | Input validation | Model input checks · GenAI input filtering |
+> | Processing (re-perform) | Version = approved · parameters controlled · outcome monitoring |
+> | Output review | Reason codes · output validation · human review |
+> | Interfaces | Source → model → decision reconciliation |
+> | Standing data | **Thresholds, cut-offs, prompts** |
+> | Audit trail | Inputs + model version + score + override |
+>
+> ### ⚖️ RMiT S 17.1 + Appendix 9 — the AI go-live gate
+> First-time AI in a critical system: BNM consultation · risk assessment · readiness confirmation · **third-party pre-implementation review**
+>
+> **Every application audit gets four AI screening questions. Standalone AI audits cover governance only.**
+
+**Recommended Visual Layout**
+Left two-thirds: the two-column table, with the left column in the established audit colour and the right column in the accent colour, so it reads as "extend, don't replace". Right third: a vertical "gate" graphic with the four S 17.1 steps as stacked blocks, the mandatory marker on top. Closing line in bold across the bottom.
+
+**Speaker Notes**
+> "This slide is how this becomes sustainable inside our application audit section rather than a separate team.
+>
+> Look at the left column — that's our existing application controls programme. Every row still applies to an AI system. The one thing that breaks is re-performing processing: you can't recalculate a model's output like you recalculate interest. So we test around it. Is the model in production the one that was approved? Are its thresholds under change control? Is it monitored, and did anyone act when it breached? And can we reconstruct a decision from the audit trail?
+>
+> The row I'd point you to is standing data. Thresholds and prompts are the new standing data. A business user moving a fraud threshold to cut complaints is an unauthorised standing-data change — and we already know exactly how to test that.
+>
+> On the right is the strongest card we have. RMiT treats AI as emerging technology. Before AI goes into a critical system for the first time, the bank has to consult BNM, do a risk assessment against Appendix 9, sign a readiness confirmation, and get an independent pre-implementation review. That's mandatory, it's specific, and it fits straight into the pre-implementation reviews we already do.
+>
+> So the proposal is simple: four AI screening questions on every application audit plan, the go-live gate on every AI component in a critical system, and a standalone AI audit only for governance and inventory."
+
+---
+
+## SLIDE 12 — Reporting and Continuous Monitoring
 
 **Key Message**
 We report in business consequence, we tier our criteria, and we stay current between audits rather than waiting two years.
@@ -406,7 +445,7 @@ Two panels side by side: "Reporting discipline" left, "Continuous monitoring" ri
 
 ---
 
-## SLIDE 12 — Key Takeaway and Ask
+## SLIDE 13 — Key Takeaway and Ask
 
 **Key Message**
 We can deliver credible AI assurance this cycle with the team we have — here is what I need.
@@ -456,9 +495,10 @@ Key message as a large centred statement in the upper third, visually distinct �
 |---|---|
 | *"There's no BNM AI regulation — what are you auditing against?"* | RMiT, PDPA and the JPDP guidelines are mandatory and already apply. We label every finding by tier so advisory points are never presented as non-compliance. (Slide 4) |
 | *"We don't have data scientists in Internal Audit."* | Eighty-five per cent of the programme is access, change, third-party and governance testing. For the remainder, five days of specialist input. (Slides 3, 5, 9) |
-| *"The business will say we're slowing down innovation."* | The framing is enablement — a clear governance path is what stops teams building in the shadows. Our first deliverable is an inventory, which helps them as much as us. (Slide 12) |
+| *"The business will say we're slowing down innovation."* | The framing is enablement — a clear governance path is what stops teams building in the shadows. Our first deliverable is an inventory, which helps them as much as us. (Slide 13) |
 | *"Isn't this Model Risk Management's job?"* | MRM covers models in its framework. Our first test is whether the boundary is defined — and in most institutions GenAI and embedded AI fall outside MRM with nothing else picking them up. (Slides 5, 8) |
-| *"Can't we wait until BNM issues something?"* | The estate is growing faster than the audit cycle, the PDPA guidelines are already in force, and building the inventory now is the prerequisite for responding to whatever BNM issues. (Slides 2, 6) |
+| *"Isn't this just another workload on the application audit team?"* | No — it extends the programmes we already run. Four screening questions per audit, the go-live gate for AI in critical systems, and standalone AI audits for governance only. (Slide 11) |
+| *"Can't we wait until BNM issues something?"* | BNM's November 2026 Feedback Statement says it isn't issuing an AI rulebook — it expects existing rules to apply. RMiT S 17.1 and the PDPA guidelines are already in force, and the AI Governance Bill is coming in 2027. (Slides 2, 4, 11) |
 
 ---
 

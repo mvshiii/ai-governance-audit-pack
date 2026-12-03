@@ -210,4 +210,24 @@ Strip away everything that is existing IT audit in new clothing, and **five** co
 
 ---
 
+## 8.4 Application controls → additional AI considerations
+
+§8.2 maps the *IT general controls*. For an application systems audit section, the same exercise at the **application control** level:
+
+| Application control area | Additional AI considerations | Domain | Test card |
+|---|---|---|---|
+| **Input controls** | Model inputs validated for schema, range and nulls; defaults detected (a defaulted input scores silently); GenAI input filtering and instruction/content separation | D4, D7 | A3, 12 |
+| **Processing controls** | Re-performance is not possible. Replace with: production version = approved version, controlled parameters, benchmark test set on each release, outcome monitoring over the period | D5, D9 | A1, 11 |
+| **Output controls** | Score distribution monitoring; reason codes for adverse decisions; GenAI output validation and grounding; designed human review | D6, D10 | 8, 9, A5 |
+| **Interface controls** | Reconcile source → feature store → model → decision system; look for decisions with no score and scores with no decision | D4 | A3 |
+| **Standing data / configuration** | Thresholds, cut-offs, rule overlays, prompt templates and model version pointers are standing data — authorised, tested, logged | D9 | A2, 10 |
+| **Application access and SoD** | Separate train / approve / deploy / change-threshold / override roles | D7 | 5, A1 |
+| **Error and exception handling** | Fallback when the model fails or is low-confidence; low-confidence cases routed to humans, not auto-approved; kill switch | D11 | A4 |
+| **Audit trail** | Decision record holds inputs at decision time, model version, score, threshold, outcome and overrider | D11 | Reconstruction test |
+| **Go-live** | RMiT S 17.1 / Appendix 9 gate for emerging technology in critical systems | D3 | A6 |
+
+Detail and the test cards are in [13](13-Application-Systems-Audit-Lens.md).
+
+---
+
 *Next: [06 — Sample Audit Tests](06-Sample-Audit-Tests.md)*

@@ -114,6 +114,25 @@
 
 ---
 
+## APPLICATION AUDIT LENS *(role: AI Governance & AI Risk Audit, application systems audit)*
+
+> **An AI system is an application with a probabilistic processing step.** You can't re-perform the processing — so test everything around it.
+
+| Control area | AI version |
+|---|---|
+| **Input** | Schema / range / null checks on model inputs; GenAI input filtering |
+| **Processing** | Production version = approved version · parameters controlled · benchmark test per release · outcome monitoring |
+| **Output** | Score distribution · reason codes · GenAI output validation · designed human review |
+| **Interface** | Reconcile source → model → decision system |
+| **Standing data** | Thresholds, cut-offs, prompts, model version pointers |
+| **Access / SoD** | Train ≠ approve ≠ deploy ≠ change threshold ≠ override |
+| **Audit trail** | Inputs at decision time + model version + score + threshold + overrider |
+| **Go-live gate** | ⚖️ RMiT **S 17.1** + **Appendix 9**: BNM consultation, risk assessment, readiness confirmation, third-party pre-implementation review (first-time AI in a critical system) |
+
+**Key automated control (fraud / AML / credit):** design → implementation → monitoring over the period → sample *both sides* of the threshold. Fraud: RMiT S 12.4 + Appendix 11.
+
+---
+
 ## THE FIVE THINGS THAT ARE GENUINELY NEW
 
 Everything else is IT audit you already know.
@@ -131,6 +150,8 @@ Everything else is IT audit you already know.
 5. **Override rate + decision timestamps** on a human-in-the-loop control
 
 None requires a data scientist. All five reliably produce findings.
+
+**Application audit version:** A6 go-live gate · A2 threshold change log · A1 production version match · A3 one-day reconciliation · A7 vendor AI features enabled. *(See [13](13-Application-Systems-Audit-Lens.md).)*
 
 ---
 

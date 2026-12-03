@@ -54,7 +54,7 @@ Use four steps:
 
 1. **Design.** Obtain the documented logic: model purpose, inputs, threshold, rule overlays, and the expected alert or decision rate. Confirm it was validated by someone independent of the developer.
 2. **Implementation.** Confirm the version and parameters in production match what was approved (13.1, processing integrity).
-3. **Operating effectiveness over the period.** Rely on ITGCs (access and change on the model *and* its parameters) **plus** evidence the model was monitored throughout: performance and drift reports, threshold breaches, and the action taken on each.
+3. **Operating effectiveness over the period.** Rely on ITGCs (access and change on the model *and* its parameters) **plus** evidence the model was monitored throughout: performance and drift reports, threshold breaches, and the action taken on each. **Before relying on those monitoring reports, test them as IPE**: confirm their data source, re-perform one metric for one period, and check the population is complete — they are usually produced by the team that owns the model.
 4. **Outcome sampling, both sides of the threshold.** Sample cases that triggered (alerts / declines) **and cases that did not**. The cases just below the threshold are where a degrading model hides. For fraud, compare to confirmed fraud cases that the model missed.
 
 **Criteria for fraud models specifically:** RMiT **S 12.4** requires fraud detection rules and capabilities to be updated promptly on new modus operandi, supported by risk analytics, and **Appendix 11 (Fraud Detection Standards)** now names account takeover using *advanced AI tools* as a scenario to detect. These are mandatory criteria an application auditor can test directly.
@@ -238,10 +238,11 @@ Project register flagging AI · risk assessment documents · readiness confirmat
 
 **Audit Procedure**
 1. From the AI inventory, list AI components that went live in the period; flag those in critical systems.
-2. For each, obtain the risk assessment and check it covers Appendix 9 paras 1 and 2(a)–(e) (use the table in 13.3).
-3. For first-time critical-system use, confirm BNM consultation happened **before** go-live, the Part B confirmation was signed, and an independent pre-implementation review was completed.
-4. For subsequent adoptions, confirm notification under S 17.2 where required.
-5. Confirm the AI roadmap appears in the annual outsourcing plan (S 17.5).
+2. **Test the critical-system classification itself** for each AI component classed non-critical: apply the institution's own criticality criteria and challenge any customer-facing channel or decisioning system classed non-critical. The S 17.1 gate only applies if the classification is right.
+3. For each AI component, obtain the risk assessment and check it covers Appendix 9 paras 1 and 2(a)–(e) (use the table in 13.3).
+4. For first-time critical-system use, confirm BNM consultation happened **before** go-live, the Part B confirmation was signed, and an independent pre-implementation review was completed.
+5. For subsequent adoptions, confirm notification under S 17.2 where required.
+6. Confirm the AI roadmap appears in the annual outsourcing plan (S 17.5).
 
 **Possible Finding**
 > *Two AI components went live in critical systems during the period. For the [system], no Appendix 9 risk assessment was prepared and the project was not flagged as emerging technology, so the S 17.1 consultation, readiness confirmation and third-party pre-implementation review did not take place. The AI adoption roadmap is not included in the annual outsourcing plan. These are non-compliances with RMiT S 17.1 and S 17.5.*
@@ -249,6 +250,8 @@ Project register flagging AI · risk assessment documents · readiness confirmat
 ---
 
 ### TEST A7 — AI Switched On Inside Vendor Applications
+
+*Make this a standing check in every SaaS application audit — most AI in a bank's estate arrives through vendor releases, not internal builds.*
 
 **Control Objective**
 AI features delivered inside existing vendor or SaaS applications are identified, assessed and approved before they are enabled.

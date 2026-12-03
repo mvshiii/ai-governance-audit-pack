@@ -13,6 +13,7 @@ Before the phases, five decisions that shape everything:
 3. **Scope on use cases, not on "AI."** "AI" is unauditably broad. A use case has an owner, a purpose, data, a decision and an impact.
 4. **Separate governance assurance from technical validation.** You test that validation happened properly. You do not re-perform it. See [07](07-Specialist-Reliance.md).
 5. **Budget for the inventory.** In a first-year AI audit, expect to spend 25–35% of the engagement establishing what AI actually exists. That is not a distraction — it is frequently the most valuable output of the whole audit.
+6. **Reuse the application audit universe.** If you sit in an application systems audit section, don't build a parallel AI universe. Tag AI inside the application inventory you already audit, and add AI checks to the pre-implementation, post-implementation and application controls reviews already in the plan. See *Step 5* below and [13](13-Application-Systems-Audit-Lens.md).
 
 ---
 
@@ -22,8 +23,8 @@ Before the phases, five decisions that shape everything:
 | | |
 |---|---|
 | **Objective** | Establish audit criteria, define scope boundaries, and secure the specialist support the engagement will need — before fieldwork starts |
-| **Activities** | Confirm the criteria tiers (mandatory / expected practice / good practice); obtain and read the current RMiT PD, the AI Governance Framework, the JPDP ADMP Guideline and any BNM AI publication issued since; agree the structuring reference (NIST AI RMF *or* ISO 42001); define what counts as "AI" for scoping purposes and write it down; identify specialist needs and book them; agree the engagement's position on relying on 2nd line work; draft the terms of reference |
-| **Stakeholders** | Head of IT Audit, CAE, Model Risk/Validation, Compliance, Legal, external specialist if used |
+| **Activities** | Confirm the criteria tiers (mandatory / expected practice / good practice); obtain and read the current RMiT PD (25 Sep 2026 issue, including S 17 and Appendix 9 on emerging technology), the AI Governance Framework, the JPDP ADMP Guideline, the BNM AI Feedback Statement (19 Nov 2026) and any BNM AI publication issued since; agree the structuring reference (NIST AI RMF *or* ISO 42001); define what counts as "AI" for scoping purposes and write it down; identify specialist needs and book them; agree the engagement's position on relying on 2nd line work; draft the terms of reference |
+| **Stakeholders** | Head of IT Audit (and Head of Application Systems Audit where separate), CAE, Model Risk/Validation, Compliance, Legal, external specialist if used |
 | **Evidence required** | Current regulatory documents; prior audit reports touching AI; 2nd line AI risk assessments and their methodology; regulatory correspondence on technology and AI |
 | **Audit procedures** | Criteria mapping exercise; review of prior coverage to avoid duplication and to identify unremediated related findings; **scope definition test** — write a one-paragraph definition of "in scope AI" and test it against five borderline examples (a rules engine, an Excel macro, a purchased CRM with a lead scorer, a GenAI copilot, an RPA bot). If your definition cannot classify all five consistently, rewrite it |
 | **Expected output** | Approved terms of reference with an explicit scope definition and a criteria matrix labelled by tier |
@@ -242,6 +243,8 @@ Question 5 asked without judgement, late in the interview, is remarkably product
 | Approval reference and expiry | Governance evidence |
 | Monitoring in place (Y/N) and frequency | Ongoing control |
 | Deployment status (pilot / production / retired) | Scope |
+| Host application / system ID (link to the application inventory or CMDB) | Lets the application audit universe and the AI inventory reconcile |
+| RMiT critical system? and S 17.1 consultation / S 17.2 notification reference | Mandatory emerging-technology gate evidence |
 | Date added / last reviewed | Inventory hygiene |
 
 > A useful sanity check: **if the inventory has no risk rating column, the institution has an asset list, not a governance tool.** An inventory that does not drive differentiated control requirements serves no governance purpose.
@@ -364,6 +367,33 @@ Some controls should be tested across the **entire** population, not a sample, b
 - Access to AI platforms — test the full user population, not a sample
 
 Combining full-population testing of cheap attributes with deep sampling of expensive ones gives far better coverage than either alone. **Say so in the report** — "47 of 47 systems tested for X" is a much stronger statement than "10 systems sampled."
+
+---
+
+## Step 5 — Embedding AI in the application audit plan
+
+🔴 **MUST-KNOW for an application systems audit section.** A standalone AI audit establishes the baseline. After that, most AI assurance should come from the application audits already in the plan.
+
+**1. Screen every application audit for AI.** Add four questions to the planning memo of every application audit:
+
+| Screening question | If yes |
+|---|---|
+| Does the application contain or call a model, or a GenAI service — including vendor features added by release? | Add test cards A1–A3 and A7 from [13](13-Application-Systems-Audit-Lens.md) |
+| Does it make or recommend decisions about customers? | Add JPDP ADMP checks, Test 9 (human oversight) and the reconstruction test |
+| Is it a critical system under RMiT? | Add Test A6 (S 17.1 / Appendix 9 gate) |
+| Is the AI component relied on as a key automated control (fraud, AML, credit)? | Use the four-step approach in [13 §13.2](13-Application-Systems-Audit-Lens.md) |
+
+**2. Use the reviews you already do.**
+
+| Existing review | AI addition |
+|---|---|
+| **Pre-implementation review** | RMiT Appendix 9 para 2 checklist; independent validation as a separate gate from UAT; fallback and kill switch designed |
+| **Post-implementation review** | Deployed version = approved version; parameters as approved; monitoring actually running; disclosure to users live |
+| **Application controls review** | AI input, processing, output, interface and standing-data controls ([13 §13.1](13-Application-Systems-Audit-Lens.md)) |
+| **Change management review** | Models, prompts, thresholds and vendor model updates in the change population |
+| **User access review** | Who can train, deploy, change thresholds and override decisions; SoD between them |
+
+**3. Keep a standalone AI engagement for entity-level work** — governance, inventory completeness, the second line, and the policy. Run it every one to two years; let the application audits cover the individual systems in between.
 
 ---
 
