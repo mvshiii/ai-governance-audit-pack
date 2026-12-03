@@ -55,14 +55,15 @@
 
 ---
 
-## 5 FRAMEWORKS / REGULATORY REFERENCES *(Malaysia, Sept 2026)*
+## 5 FRAMEWORKS / REGULATORY REFERENCES *(Malaysia, verified 3 Dec 2026)*
 
 | Reference | Status | Use it for |
 |---|---|---|
-| ⚖️ **BNM RMiT** (revised Nov 2025) | **Mandatory policy document** | Every hard finding on access, change, cloud, third party, resilience, incidents. *An AI system is a technology system* |
+| ⚖️ **BNM RMiT** (reissued 25 Sep 2026; effective 28 Nov 2025) | **Mandatory policy document** | Every hard finding on access, change, cloud, third party, resilience, incidents. *An AI system is a technology system.* AI = emerging tech: **S 9.2(c), S 17.1–17.5, Appendix 9** |
 | ⚖️ **PDPA 2010 (as amended 2024)** + **JPDP guidelines on DPIA, Automated Decision-Making & Profiling, Data Protection by Design** (2026) | **Mandatory law + regulator guidelines** | Personal data use, DPIAs, profiling, automated decisions, transparency, human review |
 | 🏛️ **AI Governance Framework** — AICB CRO Forum, BNM-supported, ABM-endorsed (2025) | **Industry framework — voluntary** | The expected-practice benchmark. Principles: transparency, accountability, fairness, privacy, robustness |
-| 📘 **BNM Discussion Paper on AI in the Malaysian Financial Sector** (5 Aug 2025) | **Discussion paper — NOT binding** | Direction of travel. Recommendations only, never criteria |
+| 📘 **BNM Discussion Paper on AI** (5 Aug 2025) + **Feedback Statement** (19 Nov 2026) | **NOT binding** — principles-based, no AI policy document planned | Direction of travel. Recommendations only, never criteria |
+| 📘 **AI Governance Bill** (NAIO consultation Jul 2026; tabling by Q1 2027) | **Not yet law** | Forward view: risk tiers, developer/deployer duties, AI incident reporting |
 | 📗 **NIST AI RMF** *or* **ISO/IEC 42001** — pick one | **Voluntary standard** | Structuring the audit programme. GOVERN/MAP/MEASURE/MANAGE, or a management-system structure |
 
 **Also mandatory and often missed:** FSA 2013 s.134 (customer secrecy) · BNM Outsourcing · BNM e-KYC PD (Apr 2024) · Fair treatment of financial consumers · AML/CFT · capital adequacy model validation.

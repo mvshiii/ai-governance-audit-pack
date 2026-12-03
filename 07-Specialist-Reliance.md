@@ -101,7 +101,7 @@ You do not need to become a data scientist. You need enough fluency to ask the r
 | Stage | What to do | Time |
 |---|---|---|
 | **1. Vocabulary** | Be able to explain, in plain English: model, training data, drift, bias, explainability, hallucination, prompt injection, RAG, guardrail, hold-out set, false positive/negative trade-off | 2–3 weeks of reading |
-| **2. Criteria** | Read the current RMiT PD, the AI Governance Framework, the JPDP ADMP and DPIA Guidelines, and the BNM AI Discussion Paper. Map them into a criteria matrix | 2 weeks |
+| **2. Criteria** | Read the current RMiT PD, the AI Governance Framework, the JPDP ADMP and DPIA Guidelines, the BNM AI Discussion Paper and its Nov 2026 Feedback Statement. Map them into a criteria matrix | 2 weeks |
 | **3. Observation** | Attend the AI governance forum as an observer for two cycles. Read the papers. Note what is and is not challenged | 2–3 months, in parallel |
 | **4. First engagement** | Run an AI inventory and governance audit — no model-level technical testing. This alone delivers high value and builds credibility | One cycle |
 | **5. Deepening** | Add model-level lifecycle testing on 2–3 high-risk use cases, with a specialist reviewing validation quality | Second cycle |

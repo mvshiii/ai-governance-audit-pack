@@ -2,7 +2,8 @@
 
 **For:** IT Audit / Technology Risk professionals moving into AI Governance assurance
 **Context:** Malaysian financial institutions
-**Currency:** Information verified as at **September 2026**
+**Currency:** Information verified as at **3 December 2026** (first built September 2026)
+**Role focus:** *AI Governance and AI Risk Audit* within an **Application Systems Audit** section — start with [13](13-Application-Systems-Audit-Lens.md) if that is you
 **Framing:** This is an *IT Audit capability-building* pack, not AI engineering training.
 
 ---
@@ -24,6 +25,7 @@
 | 10 | [Transferable Skills](10-Transferable-Skills.md) | How cybersecurity audit experience maps across | Personal development planning |
 | 11 | [Cheat Sheet](11-Cheat-Sheet.md) | One-page revision sheet | Before a meeting or exam |
 | 12 | [Critical Review](12-Critical-Review.md) | Head of IT Audit challenging this methodology | Before you commit to the approach |
+| 13 | [Application Systems Audit Lens](13-Application-Systems-Audit-Lens.md) | AI as an application: input / processing / output / interface / standing-data controls, RMiT S 17.1 + Appendix 9 go-live gate, 7 application-level test cards, interview prep for the role | Interviewing for, or working in, application systems audit |
 
 ---
 
@@ -31,7 +33,7 @@
 
 1. **AI audit is not a new discipline — it is your existing discipline applied to a new class of asset.** The chain is unchanged: Requirement → Risk → Control → Evidence → Test → Finding → Recommendation.
 2. **You audit whether appropriate validation happened; you do not personally perform statistical model validation.** Confusing these two is the single most common failure mode for new AI auditors.
-3. **In Malaysia today, most AI-specific expectations are guidance or voluntary — but the *existing* mandatory requirements (RMiT, FSA s.134 secrecy, outsourcing, PDPA) already bite on AI systems.** Audit against what is enforceable first.
+3. **In Malaysia today, most AI-specific expectations are guidance or voluntary — BNM's Nov 2026 Feedback Statement confirmed no AI policy document is planned — but the *existing* mandatory requirements (RMiT, FSA s.134 secrecy, outsourcing, PDPA) already bite on AI systems, and RMiT names AI directly as emerging technology (S 17.1, Appendix 9).** Audit against what is enforceable first.
 
 ---
 
@@ -48,4 +50,15 @@
 
 ## Source discipline
 
-Regulatory positions in this pack were verified against primary sources in September 2026. Where a status may have moved, the file says so explicitly. **Before issuing any audit report, re-verify the version and effective date of every policy document you cite** — BNM revised RMiT in November 2025 and the JPDP guidelines were only finalised in May 2026, so criteria in this space are moving quickly.
+Regulatory positions in this pack were verified against primary sources in September 2026 and refreshed on 3 December 2026. Where a status may have moved, the file says so explicitly. **Before issuing any audit report, re-verify the version and effective date of every policy document you cite** — BNM reissued RMiT on 25 September 2026 (less than a year after the November 2025 revision), the JPDP guidelines were issued on 30 April 2026, and the national AI Governance Bill is expected in Parliament by Q1 2027, so criteria in this space are moving quickly.
+
+### What changed in the December 2026 refresh
+
+| Development | Date | Effect on the pack |
+|---|---|---|
+| BNM **Feedback Statement** on AI in the financial sector | 19 Nov 2026 | Principles-based, proportionate; **no AI policy document**. Strengthens reliance on existing rules + industry frameworks |
+| **RMiT reissued** (BNM/RH/PD 028-98) | 25 Sep 2026 | Adds NCII Code of Practice (Cyber Security Act 2024), stronger cyber and third-party rules. Emerging-tech provisions (S 17.1, Appendix 9) now used as an AI go-live gate — see 13 |
+| **AI Governance Bill** consultation → Cabinet | Jul–Oct 2026 | Risk tiers, developer/deployer duties, AI incident reporting, Central AI Authority under AI Malaysia Bhd. Tabling by Q1 2027. Tier 3 only |
+| AICB **AI Model Risk Management Framework** | Forthcoming | Named by BNM; future Tier 2 benchmark for validation and monitoring |
+| SC Malaysia **MCCG review** consultation | Jul 2026 | Board oversight and disclosure of AI use for PLCs |
+| New file **13** | Dec 2026 | Application systems audit lens for the *AI Governance and AI Risk Audit* role |

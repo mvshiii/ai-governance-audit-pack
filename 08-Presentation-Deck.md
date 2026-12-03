@@ -44,9 +44,11 @@ AI is already embedded in our regulated processes, the regulator is actively sha
 > Over 70% of Malaysian financial service providers have deployed at least one AI application — up sharply year on year *(BNM, 2025)*
 >
 > **The regulator is moving**
-> - BNM Discussion Paper on AI in the Financial Sector — Aug 2025
+> - BNM Discussion Paper on AI (Aug 2025) → **Feedback Statement, Nov 2026**: principles-based, proportionate — existing rules apply to AI
+> - RMiT reissued Sept 2026 — AI treated as *emerging technology* (Appendix 9)
 > - Industry AI Governance Framework — endorsed by ABM, supported by BNM
-> - New JPDP guidelines on automated decision-making — 2026
+> - New JPDP guidelines on automated decision-making — Apr 2026
+> - National **AI Governance Bill** — to Parliament by Q1 2027
 >
 > **The Governor has been explicit**
 > > *"Responsibility cannot be delegated to an algorithm."*
@@ -62,7 +64,7 @@ Three stacked bands, each with a bold header and two supporting lines. The Gover
 >
 > First, scale. BNM's own survey puts adoption above seventy per cent of financial service providers. This is no longer pilots.
 >
-> Second, regulatory direction. BNM issued a discussion paper in August 2025 and has said a feedback statement is coming. The industry, through the AICB Chief Risk Officers' Forum and with BNM's support, has published an AI Governance Framework. And in May this year the Data Protection Commissioner issued guidelines on automated decision-making that speak directly to what our models do.
+> Second, regulatory direction. BNM issued a discussion paper in August 2025 and closed it out with a feedback statement on 19 November: no new AI rulebook — BNM expects existing requirements and industry frameworks to do the work. A national AI Governance Bill is due in Parliament by the first quarter of next year. The industry, through the AICB Chief Risk Officers' Forum and with BNM's support, has published an AI Governance Framework. And in April this year the Data Protection Commissioner issued guidelines on automated decision-making that speak directly to what our models do.
 >
 > Third — and this is the one that matters for us — the Governor put accountability on the record in July. If the regulator is saying responsibility cannot be delegated to an algorithm, the obvious next question to this institution is: who *is* responsible, and how do you know it's working? That question lands on Internal Audit.
 >
@@ -114,7 +116,7 @@ There is no mandatory AI regulation yet — but existing mandatory requirements 
 > ## What we audit against
 >
 > **⚖️ Mandatory — enforceable findings today**
-> - **RMiT** (revised Nov 2025) — access, change, cloud, third party, resilience, incident management. *An AI system is a technology system.*
+> - **RMiT** (reissued Sept 2026) — access, change, cloud, third party, resilience, incident management; **S 17.1 + Appendix 9** for AI as emerging technology in critical systems. *An AI system is a technology system.*
 > - **PDPA 2010** (as amended 2024) + **JPDP guidelines on DPIA, Automated Decision-Making & Profiling, Data Protection by Design** (2026)
 > - **FSA s.134** customer information secrecy · **Outsourcing** · **e-KYC** · **Fair treatment of financial consumers**
 >
@@ -122,7 +124,8 @@ There is no mandatory AI regulation yet — but existing mandatory requirements 
 > - **AI Governance Framework** — AICB CRO Forum, BNM-supported, ABM-endorsed. Principles: transparency, accountability, fairness, privacy, robustness
 >
 > **📘 Direction of travel — not yet a requirement**
-> - **BNM Discussion Paper on AI** (Aug 2025); feedback statement indicated for 2026
+> - **BNM Discussion Paper on AI** (Aug 2025) + **Feedback Statement** (Nov 2026) — no AI policy document planned
+> - **AI Governance Bill** — risk-tiered, incident reporting; tabling by Q1 2027
 >
 > **We will label every finding by tier. No advisory point will be presented as non-compliance.**
 
@@ -132,9 +135,9 @@ Three horizontal tiers stacked vertically, colour-coded by weight: solid/dark fo
 **Speaker Notes**
 > "This is the slide I'd ask you to hold on to, because it's where AI audits usually go wrong in the closing meeting.
 >
-> As of today there is no BNM policy document on AI. Management will say that — and they'll be right. But it doesn't get anyone off the hook, because AI systems are already covered by the requirements in the middle of that top tier. RMiT doesn't need an AI chapter to apply to AI. An AI platform has users, changes, endpoints, and a cloud dependency. If it isn't in our user access review population, that's an RMiT gap, and we can name the clause.
+> As of today there is no BNM policy document on AI, and November's feedback statement confirms none is coming soon. Management will say that — and they'll be right. But it doesn't get anyone off the hook, because AI systems are already covered by the requirements in the middle of that top tier. RMiT doesn't need an AI chapter to apply to AI. An AI platform has users, changes, endpoints, and a cloud dependency. If it isn't in our user access review population, that's an RMiT gap, and we can name the clause.
 >
-> Same with the PDPA. The Commissioner's automated decision-making guideline, issued in May, is the closest thing Malaysia has to direct regulation of algorithmic decisions — and it's cross-sector, so it applies to us now.
+> Same with the PDPA. The Commissioner's automated decision-making guideline, issued at the end of April, is the closest thing Malaysia has to direct regulation of algorithmic decisions — and it's cross-sector, so it applies to us now.
 >
 > The middle tier is the sector's own framework. That's our benchmark for 'expected practice' — developed with BNM's support and endorsed by ABM. A gap against it isn't non-compliance, but it is a variance from what our peers are doing, and that's a legitimate thing to report to this Committee.
 >
